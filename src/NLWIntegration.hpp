@@ -1,4 +1,5 @@
 #include <ccTypes.h>
+#include <vector>
 
 enum class NLWRatingType {
     Regular,

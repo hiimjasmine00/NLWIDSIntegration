@@ -3,6 +3,8 @@
 #include <Geode/binding/ButtonSprite.hpp>
 #include <Geode/binding/GJSearchObject.hpp>
 #include <Geode/binding/LevelBrowserLayer.hpp>
+#include <Geode/cocos/extensions/GUI/CCControlExtension/CCScale9Sprite.h>
+#include <Geode/cocos/layers_scenes_transitions_nodes/CCTransition.h>
 #include <Geode/loader/Mod.hpp>
 #include <Geode/ui/TextArea.hpp>
 #include <Geode/utils/web.hpp>

@@ -12,12 +12,11 @@ jobs:
       url: ${{ steps.mod-release.outputs.url }}
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: hiimjasmine00/release-geode-mod@main
         id: mod-release
         with:
-          branch: main
           token: ${{ secrets.GITHUB_TOKEN }}
 
   publish:
@@ -29,7 +28,7 @@ jobs:
       url: ${{ steps.mod-publish.outputs.url }}
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: hiimjasmine00/release-geode-mod/publish@main
         id: mod-publish
