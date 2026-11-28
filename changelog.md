@@ -1,6 +1,7 @@
 # NLW and IDS Integration Changelog
 ## v1.4.1 (2026-11-28)
 - Ported to Geometry Dash v2.209 and Geode v6.0.0
+- Added colors for "Excruciating" and "Merciless" tiers ([#1](https://github.com/hiimjasmine00/NLWIDSIntegration/pull/1))
 
 ## v1.4.0 (2026-05-07)
 - Ported to Geometry Dash v2.208 and Geode v5.0.0
